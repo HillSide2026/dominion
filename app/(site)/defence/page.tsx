@@ -61,42 +61,6 @@ const idealClients = [
   'Industry groups and public bodies navigating regulatory and market access issues'
 ];
 
-const pricingOptions = [
-  {
-    title: 'Regulatory Scan',
-    price: 'Fixed scope',
-    description:
-      'A focused review of one market, product category, trade flow, or regulatory issue.',
-    items: [
-      'Initial issue assessment',
-      'Requirements and exposure map',
-      'Priority recommendations'
-    ]
-  },
-  {
-    title: 'Advisory Mandate',
-    price: 'Monthly advisory',
-    description:
-      'Ongoing support for teams managing active regulatory, tariff, or trade defence matters.',
-    items: [
-      'Recurring advisory access',
-      'Issue triage and documentation review',
-      'Coordination across internal stakeholders'
-    ]
-  },
-  {
-    title: 'Strategic Engagement',
-    price: 'Custom scope',
-    description:
-      'A deeper mandate for organizations facing complex market access, trade barrier, or compliance challenges.',
-    items: [
-      'Multi-jurisdictional workplan',
-      'Stakeholder and counterparty strategy',
-      'Implementation support'
-    ]
-  }
-];
-
 export const metadata: Metadata = {
   title: 'Defence | Dominion Partners',
   description:
@@ -107,9 +71,9 @@ export default function DefencePage() {
   return (
     <main className="bg-white">
       <ServicePageHero
-        eyebrow="Defence"
-        title="Defence"
-        description="Strategic support for organizations navigating tariffs, trade barriers, customs issues, and cross-border compliance."
+        eyebrow="Trade Defence"
+        title="Trade Defence"
+        description="Strategic support and representations for organizations navigating tariffs, trade barriers, and customs issues"
       />
 
       <ServicePageSection>
@@ -261,52 +225,6 @@ export default function DefencePage() {
               </li>
             ))}
           </ul>
-        </div>
-      </ServicePageSection>
-
-      <ServicePageSection>
-        <div>
-          <div className="max-w-[760px]">
-            <h2 className="text-3xl font-semibold tracking-tight text-brand-ink sm:text-4xl">
-              Pricing
-            </h2>
-            <p className="mt-6 text-lg leading-8 text-brand-text">
-              Engagements are scoped around the regulatory issue, number of
-              jurisdictions, urgency, and level of implementation support
-              required.
-            </p>
-          </div>
-          <div className="mt-12 grid gap-6 lg:grid-cols-3">
-            {pricingOptions.map((option) => (
-              <article
-                key={option.title}
-                className="flex rounded-[28px] border border-brand-border bg-white p-8 shadow-soft sm:p-10"
-              >
-                <div className="flex min-h-[360px] flex-col">
-                  <h3 className="text-2xl font-semibold tracking-tight text-brand-ink">
-                    {option.title}
-                  </h3>
-                  <p className="mt-4 text-base font-semibold uppercase tracking-eyebrow text-brand-primary">
-                    {option.price}
-                  </p>
-                  <p className="mt-5 text-base leading-7 text-brand-text">
-                    {option.description}
-                  </p>
-                  <ul className="mt-8 space-y-4 border-t border-brand-border pt-6">
-                    {option.items.map((item) => (
-                      <li
-                        key={item}
-                        className="flex items-start gap-3 text-base leading-7 text-brand-ink"
-                      >
-                        <span className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-primary" />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </article>
-            ))}
-          </div>
         </div>
       </ServicePageSection>
 
