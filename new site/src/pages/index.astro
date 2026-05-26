@@ -11,8 +11,6 @@ import Features3 from '~/components/widgets/Features3.astro';
 import FAQs from '~/components/widgets/FAQs.astro';
 import Brands from '~/components/widgets/Brands.astro';
 
-import { YouTube } from 'astro-embed';
-
 const metadata = {
   title: 'Startup Landing Page',
 };
@@ -24,45 +22,30 @@ const metadata = {
   <!-- Hero Widget ******************* -->
 
   <Hero
-    tagline="Startup Web Demo"
+    tagline="Global Trade Services"
     actions={[
       {
         variant: 'primary',
-        target: '_blank',
-        text: 'Get templates',
-        href: 'https://github.com/arthelokyo/astrowind',
-        icon: 'tabler:download',
+        text: 'Explore Services',
+        href: '#features',
       },
-      { text: 'Learn more', href: '#features' },
+      { text: 'Access Portal', href: '/sign-in' },
     ]}
   >
     <Fragment slot="title">
-      Improve <span class="hidden sm:inline">the online presence of</span> your <span
-        class="text-accent dark:text-white">Startup</span
-      > with Astrowind templates
+      Strategic Trade Advisory for Organizations Operating Across Global Markets
     </Fragment>
 
     <Fragment slot="subtitle">
-      Step into the spotlight with <span class="font-semibold">Astrowind</span> templates, your pathway to fortifying your
-      startup's digital footprint, fostering credibility, and expanding your reach.
-    </Fragment>
-
-    <Fragment slot="image">
-      <YouTube id="gxBkghlglTg" title="Astro just Launched.... Could it be the ultimate web framework?" />
-      <style is:inline>
-        lite-youtube {
-          margin: 0 auto;
-          max-width: 100%;
-        }
-      </style>
+      Dominion helps organizations navigate international trade, regulatory complexity, and cross-border growth through strategic advisory and global market expertise.
     </Fragment>
   </Hero>
 
   <!-- Features2 Widget ************** -->
 
   <Features2
-    title="About us"
-    subtitle="We believe in the magic of turning dreams into stunning realities. Founded by passionate developers with a shared vision, we set out to simplify the website creation process. Our templates bring together the innovation of Astro v6 and the versatility of Tailwind CSS v4, enabling you to express your unique brand identity like never before."
+    title="About Dominion"
+    subtitle="Dominion partners with organizations navigating international growth, trade complexity, and evolving regulatory environments. Our team combines strategic insight, commercial expertise, and global market experience to support confident decision-making across borders."
   >
     <Fragment slot="bg">
       <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
@@ -72,21 +55,21 @@ const metadata = {
   <!-- Stats Widget ****************** -->
 
   <Stats
-    title="Discover the impressive impact of Astrowind"
-    subtitle="The numbers below reflect the trust our users have placed in us and the remarkable outcomes we've helped them achieve."
+    title="Supporting International Growth & Trade Leadership"
+    subtitle="We help businesses strengthen global operations, expand into new markets, and build resilient international partnerships."
     stats={[
-      { title: 'Downloads', amount: '182K' },
-      { title: 'Websites Launched', amount: '87' },
-      { title: 'User Ratings', amount: '4.8' },
-      { title: 'Satisfied Clients', amount: '116K' },
+      { title: 'International Engagements', amount: '182+' },
+      { title: 'Cross-Border Initiatives', amount: '87' },
+      { title: 'Client Experience Rating', amount: '4.8' },
+      { title: 'Global Partnerships Advised', amount: '116+' },
     ]}
   />
 
   <!-- Brands Widget ****************** -->
 
   <Brands
-    title="Partnerships & Collaborations"
-    subtitle="At Astrowind, we believe in the power of collaboration to drive innovation and create exceptional experiences."
+    title="Global Partnerships & Strategic Relationships"
+    subtitle="Dominion collaborates with industry leaders, institutional partners, and international organizations to support long-term trade and growth strategies."
     icons={[]}
     images={[
       {
@@ -101,7 +84,6 @@ const metadata = {
         src: 'https://cdn.pixabay.com/photo/2013/10/01/10/29/ebay-189064_1280.png',
         alt: 'Ebay',
       },
-
       {
         src: 'https://cdn.pixabay.com/photo/2015/04/13/17/45/icon-720944_1280.png',
         alt: 'Youtube',
@@ -132,25 +114,24 @@ const metadata = {
   <!-- Features2 Widget ************** -->
 
   <Features2
-    title="What services do we provide?"
-    subtitle="We offer a wide range of website templates that suit various industries and purposes such as business, portfolio, e-commerce, blog, etc."
+    title="Strategic Trade & International Advisory Services"
+    subtitle="Our services are designed to help organizations manage international expansion, regulatory challenges, and strategic global operations."
     items={[
       {
-        title: 'Installation Instructions',
-        description:
-          'Offer clear instructions on how to download the purchased templates and install them on various website platforms or content management systems.',
+        title: 'Market Access Strategies',
+        description: 'Strategic guidance for organizations seeking to access new markets.',
         icon: 'flat-color-icons:document',
       },
       {
-        title: 'Demo and Previews',
+        title: 'Trade Defence',
         description:
-          'Provide interactive demos and previews that allow customers to see how their chosen template will look and function before making a purchase.',
+          'Advisory support for trade regulations, operational risk management, and evolving international compliance requirements.',
         icon: 'flat-color-icons:template',
       },
       {
-        title: 'Technical Support',
+        title: 'Strategic Partnership Development',
         description:
-          'Providing customer support for any technical issues related to the templates or their implementation.',
+          'Supporting relationship development with global stakeholders, institutional partners, and international business networks.',
         icon: 'flat-color-icons:voice-presentation',
       },
     ]}
@@ -164,41 +145,38 @@ const metadata = {
 
   <Features
     id="features"
-    title="Main features of our templates"
-    subtitle="Possess several key characteristics to effectively cater to the needs of startups and entrepreneurs."
+    title="Core Advisory Capabilities"
+    subtitle="Our expertise supports organizations operating in dynamic and increasingly interconnected global markets."
     columns={3}
     items={[
       {
-        title: 'Modern and Professional Design',
-        description:
-          'Have a contemporary design that reflects current design trends and gives a professional impression.',
+        title: 'Global Market Intelligence',
+        description: 'Strategic insights and international market analysis to support informed business and trade decisions.',
         icon: 'tabler:artboard',
       },
       {
-        title: 'Responsive and Mobile-Friendly',
-        description: 'Adapt seamlessly to different screen sizes and devices to ensure a consistent experience.',
+        title: 'Cross-Border Growth Strategy',
+        description: 'Advisory support for organizations managing expansion across multiple international markets.',
         icon: 'tabler:picture-in-picture',
       },
       {
-        title: 'Customizability',
-        description:
-          'Easily customizable, allowing users to adapt the design, colors, typography, and content to match their brand identity.',
+        title: 'Tailored Strategic Advisory',
+        description: 'Customized advisory solutions aligned with operational priorities, industry dynamics, and growth objectives.',
         icon: 'tabler:adjustments-horizontal',
       },
       {
-        title: 'Fast Loading Times',
-        description: 'Optimized for speed to ensure a smooth user experience and favorable search engine rankings.',
+        title: 'Operational Efficiency & Execution',
+        description: 'Practical guidance and responsive execution support for fast-moving international business environments.',
         icon: 'tabler:rocket',
       },
       {
-        title: 'Search Engine Optimization (SEO)',
-        description:
-          'Incorporate SEO best practices in template structure and code to improve visibility in search engine results.',
+        title: 'International Trade Expertise',
+        description: 'Deep expertise in global trade frameworks, policy environments, and international regulatory considerations.',
         icon: 'tabler:arrows-right-left',
       },
       {
-        title: 'Compatibility',
-        description: 'The templates work seamlessly across various content management systems and website builders.',
+        title: 'Global Relationship Network',
+        description: 'Access to international stakeholders, strategic partners, and cross-border collaboration opportunities.',
         icon: 'tabler:plug-connected',
       },
     ]}
@@ -210,34 +188,34 @@ const metadata = {
     title="Frequently Asked Questions"
     items={[
       {
-        title: 'What are landing page templates?',
+        title: 'Which industries does Dominion support?',
         description:
-          'Landing page templates are pre-designed web page layouts that are specifically created to serve as a foundation for building effective landing pages. These templates are designed to capture the attention of visitors and guide them towards a specific action or goal, such as signing up for a newsletter, making a purchase, or downloading a resource.',
+          'We work with organizations across trade, logistics, finance, manufacturing, technology, and international business sectors.',
       },
       {
-        title: 'Why should I use a template?',
+        title: 'How does your advisory process work?',
         description:
-          'Some of the advantages are that they provide a ready-to-use structure,  saving you significant time. Are designed with user-friendliness in mind and provide a cost-effective alternative, saving you money while still delivering a quality result.',
+          'We collaborate closely with clients to assess strategic objectives, evaluate market opportunities, and develop tailored international growth strategies.',
       },
       {
-        title: 'Can I preview templates before buying?',
+        title: 'Do you advise on international expansion initiatives?',
         description:
-          'Yes, the templates allow you to preview them before making a purchase. There is a "Demo" button associated with each template.',
+          'Yes. We support organizations expanding into new markets through strategic planning, partnership development, and trade advisory services.',
       },
       {
-        title: 'Do I need technical skills to use a template?',
+        title: 'Do you provide long-term advisory support?',
         description:
-          'Advanced technical skills are not required to use a template, but having a basic understanding of web navigation and familiarity with using online tools can still be beneficial. If you have more specific customization needs, you might need to consult guides or reach out to customer support for assistance.',
+          'Yes. Dominion provides ongoing strategic consultation and advisory support throughout each stage of international growth and market engagement.',
       },
       {
-        title: 'Can I use the template on multiple websites?',
+        title: 'Who do you typically work with?',
         description:
-          'No, the template comes with a single-use license, meaning you can use the template on one website or project only. Using the template on additional websites would require purchasing additional licenses.',
+          'We support both emerging and established organizations seeking international growth, strategic partnerships, and trade expertise.',
       },
       {
-        title: 'What if I need help with customization?',
+        title: 'How do we begin working together?',
         description:
-          "The templates provides a comprehensive step-by-step guide that walk you through the customization process. If you still have doubts, you can reach out to our customer support team. They can answer your questions, provide guidance on customization, and address any issues you're facing.",
+          'Connect with our team to discuss your objectives, operational challenges, and international growth priorities.',
       },
     ]}
   >
@@ -249,8 +227,8 @@ const metadata = {
   <!-- Features3 Widget ************** -->
 
   <Features3
-    title="Let us know how we can help"
-    subtitle="We’re here to help and answer any question you might have."
+    title="Connect With Dominion"
+    subtitle="Our advisors are available to discuss trade strategy, international partnerships, and cross-border business opportunities."
     columns={4}
     items={[
       {
@@ -258,7 +236,7 @@ const metadata = {
         icon: 'tabler:phone',
         callToAction: {
           target: '_blank',
-          text: 'Call us',
+          text: 'Speak With Our Team',
           href: '/',
           variant: 'link',
         },
@@ -268,7 +246,7 @@ const metadata = {
         icon: 'tabler:mail',
         callToAction: {
           target: '_blank',
-          text: 'Write to us',
+          text: 'Contact by Email',
           href: '/',
           variant: 'link',
         },
@@ -278,7 +256,7 @@ const metadata = {
         icon: 'tabler:message-circle',
         callToAction: {
           target: '_blank',
-          text: 'Start chatting',
+          text: 'Talk With Sales',
           href: '/',
           variant: 'link',
         },
@@ -288,7 +266,7 @@ const metadata = {
         icon: 'tabler:message-circle',
         callToAction: {
           target: '_blank',
-          text: 'Start chatting',
+          text: 'Connect With Support',
           href: '/',
           variant: 'link',
         },
@@ -302,18 +280,15 @@ const metadata = {
     actions={[
       {
         variant: 'primary',
-        target: '_blank',
-        text: 'Get templates',
-        href: 'https://github.com/arthelokyo/astrowind',
-        icon: 'tabler:download',
+        text: 'Request Strategic Advisory',
+        href: '/contact',
       },
     ]}
   >
-    <Fragment slot="title">Be a part of our vision</Fragment>
+    <Fragment slot="title">Build the Future of Global Trade</Fragment>
 
     <Fragment slot="subtitle">
-      Discover a dynamic work environment, unparalleled growth opportunities, and the chance to make a meaningful
-      impact.
+      Join a team focused on international strategy, global partnerships, and the evolving future of international commerce.
     </Fragment>
   </CallToAction>
 </Layout>

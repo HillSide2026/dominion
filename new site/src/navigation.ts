@@ -3,119 +3,74 @@ import { getPermalink, getBlogPermalink, getAsset } from './utils/permalinks';
 export const headerData = {
   links: [
     {
-      text: 'Homes',
+      text: 'Services',
       links: [
         {
-          text: 'SaaS',
-          href: getPermalink('/homes/saas'),
+          text: 'Trade Advisory',
+          href: getPermalink('/trade-advisory'),
         },
         {
-          text: 'Startup',
-          href: getPermalink('/homes/startup'),
+          text: 'Trade Defence',
+          href: getPermalink('/defence'),
         },
         {
-          text: 'Mobile App',
-          href: getPermalink('/homes/mobile-app'),
+          text: 'Market Access',
+          href: '#',
         },
         {
-          text: 'Personal',
-          href: getPermalink('/homes/personal'),
+          text: 'Treasury Advisory',
+          href: getPermalink('/treasury'),
         },
       ],
     },
     {
-      text: 'Pages',
+      text: 'Industries',
       links: [
         {
-          text: 'Features (Anchor Link)',
-          href: getPermalink('/#features'),
+          text: 'Manufacturing',
+          href: '#',
         },
         {
-          text: 'Services',
-          href: getPermalink('/services'),
+          text: 'Energy',
+          href: '#',
         },
         {
-          text: 'Pricing',
-          href: getPermalink('/pricing'),
+          text: 'Financial Services',
+          href: '#',
         },
         {
-          text: 'About us',
-          href: getPermalink('/about'),
-        },
-        {
-          text: 'Contact',
-          href: getPermalink('/contact'),
-        },
-        {
-          text: 'Terms',
-          href: getPermalink('/terms'),
-        },
-        {
-          text: 'Privacy policy',
-          href: getPermalink('/privacy'),
+          text: 'Technology',
+          href: '#',
         },
       ],
     },
     {
-      text: 'Landing',
-      links: [
-        {
-          text: 'Lead Generation',
-          href: getPermalink('/landing/lead-generation'),
-        },
-        {
-          text: 'Long-form Sales',
-          href: getPermalink('/landing/sales'),
-        },
-        {
-          text: 'Click-Through',
-          href: getPermalink('/landing/click-through'),
-        },
-        {
-          text: 'Product Details (or Services)',
-          href: getPermalink('/landing/product'),
-        },
-        {
-          text: 'Coming Soon or Pre-Launch',
-          href: getPermalink('/landing/pre-launch'),
-        },
-        {
-          text: 'Subscription',
-          href: getPermalink('/landing/subscription'),
-        },
-      ],
-    },
-    {
-      text: 'Blog',
-      links: [
-        {
-          text: 'Blog List',
-          href: getBlogPermalink(),
-        },
-        {
-          text: 'Article',
-          href: getPermalink('get-started-website-with-astro-tailwind-css', 'post'),
-        },
-        {
-          text: 'Article (with MDX)',
-          href: getPermalink('markdown-elements-demo-post', 'post'),
-        },
-        {
-          text: 'Category Page',
-          href: getPermalink('tutorials', 'category'),
-        },
-        {
-          text: 'Tag Page',
-          href: getPermalink('astro', 'tag'),
-        },
-      ],
-    },
-    {
-      text: 'Widgets',
+      text: 'Global Partners',
       href: '#',
     },
+    {
+      text: 'Insights',
+      links: [
+        {
+          text: 'Trade Intelligence',
+          href: '#',
+        },
+        {
+          text: 'Regulatory Updates',
+          href: '#',
+        },
+        {
+          text: 'Market Analysis',
+          href: '#',
+        },
+      ],
+    },
+    {
+      text: 'About',
+      href: getPermalink('/about'),
+    },
   ],
-  actions: [{ text: 'Download', href: 'https://github.com/arthelokyo/astrowind', target: '_blank' }],
+  actions: [{ text: 'Client Portal', href: getPermalink('/sign-in') }],
 };
 
 export const footerData = {
