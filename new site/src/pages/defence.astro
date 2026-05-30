@@ -1,41 +1,226 @@
 ---
-import Layout from '~/layouts/LandingLayout.astro';
+import Layout from '~/layouts/PageLayout.astro';
 
-import Hero from '~/components/widgets/Hero.astro';
+import Hero2 from '~/components/widgets/Hero2.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
+import Features3 from '~/components/widgets/Features3.astro';
+import Content from '~/components/widgets/Content.astro';
+import Testimonials from '~/components/widgets/Testimonials.astro';
+import FAQs from '~/components/widgets/FAQs.astro';
 
 const metadata = {
-  title: 'Product Details Landing Page Demo',
+  title: 'Trade Defence',
 };
 ---
 
 <Layout metadata={metadata}>
   <!-- Hero2 Widget ******************* -->
 
-  <Hero
-    tagline="Product Details Demo"
-    title="Product Landing Page: Showcase with Precision and Passion!"
-    subtitle="Step-by-step guide to designing a Landing Page that highlights every facet of your product or service."
+  <Hero2
+    tagline="Trade Defence"
     actions={[
-      { variant: 'primary', text: 'Call to Action', href: '#', icon: 'tabler:square-rounded-arrow-right' },
-      { text: 'Learn more', href: '#' },
+      { variant: 'primary', text: 'Request Consultation', href: '/contact' },
+      { text: 'View Defence Areas', href: '#features' },
     ]}
     image={{
-      src: 'https://images.unsplash.com/photo-1473188588951-666fce8e7c68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2174&q=80',
-      alt: 'A spotlight on a product. Product Details Landing Page Demo',
+      src: 'https://images.unsplash.com/photo-1535303311164-664fc9ec6532?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80',
+      alt: 'Trade Defence',
+    }}
+  >
+    <Fragment slot="title">
+      Strategic Trade Defence for Cross-Border Businesses.
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      We advise organizations responding to trade remedies, tariff exposure, anti-dumping matters, safeguard measures, and evolving trade restrictions.
+    </Fragment>
+  </Hero2>
+
+  <!-- Features3 Widget ************** -->
+
+  <Features3
+    id="features"
+    title="How Engagements Typically Begin."
+    subtitle="Engagements typically begin with a review of trade exposure, affected products, relevant jurisdictions, and commercial implications."
+    tagline="Engagement Process"
+    columns={2}
+    items={[
+      {
+        title: 'Initial Consultation',
+        description: 'Discuss the trade measure, affected markets, product categories, and immediate commercial concerns.',
+        icon: 'tabler:square-number-1',
+      },
+      {
+        title: 'Exposure Review',
+        description: 'Assess tariff exposure, remedy proceedings, customs treatment, and jurisdictional considerations.',
+        icon: 'tabler:square-number-2',
+      },
+      {
+        title: 'Strategic Positioning',
+        description: 'Identify available response strategies, supporting documentation, and commercial implications.',
+        icon: 'tabler:square-number-3',
+      },
+      {
+        title: 'Ongoing Advisory Support',
+        description: 'Provide continuing support across trade remedy proceedings, tariff strategy, and international trade restrictions.',
+        icon: 'tabler:square-number-4',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1521517407911-565264e7d82d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80',
+      alt: 'Advisory Engagement',
     }}
   />
 
-  <CallToAction
-    title="Coming soon"
-    subtitle="We are working on the content of these demo pages. You will see them very soon. Stay tuned Stay tuned!"
-    actions={[
+  <!-- Content Widget **************** -->
+
+  <Content
+    isReversed
+    items={[
       {
-        variant: 'primary',
-        text: 'Download Template',
-        href: 'https://github.com/arthelokyo/astrowind',
-        icon: 'tabler:download',
+        title: 'Anti-Dumping Matters',
+        description: 'Strategic advisory relating to anti-dumping exposure, proceedings, and commercial response planning.',
+        icon: 'tabler:wand',
       },
+      {
+        title: 'Countervailing Duties',
+        description: 'Support for matters involving subsidies, duty exposure, and related trade remedy considerations.',
+        icon: 'tabler:settings',
+      },
+      {
+        title: 'Safeguards & Restrictions',
+        description: 'Advisory relating to safeguard measures, import restrictions, and market access constraints.',
+        icon: 'tabler:template',
+      },
+      {
+        title: 'Tariff Strategy',
+        description: 'Guidance on tariff exposure, classification implications, and cross-border commercial impact.',
+        icon: 'tabler:carousel-horizontal',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1576153192621-7a3be10b356e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1674&q=80',
+      alt: 'Trade Defence Capabilities',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Integrated Advisory Capabilities</h3>
+    </Fragment>
+  </Content>
+
+  <!-- Content Widget **************** -->
+
+  <Content
+    isAfterContent
+    items={[
+      {
+        title: 'Trade Remedies',
+        description: 'Advisory relating to anti-dumping, countervailing duties, safeguards, and related proceedings.',
+        icon: 'tabler:globe',
+      },
+      {
+        title: 'Tariff Exposure',
+        description: 'Strategic review of tariff impact, product treatment, and market access implications.',
+        icon: 'tabler:building-bank',
+      },
+      {
+        title: 'Commercial Response',
+        description: 'Support for organizations assessing operational, pricing, and market consequences.',
+        icon: 'tabler:shield-check',
+      },
+      {
+        title: 'International Trade Restrictions',
+        description: 'Advisory relating to restrictions, policy shifts, and cross-border commercial constraints.',
+        icon: 'tabler:route',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1453738773917-9c3eff1db985?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+      alt: 'Trade Defence Approach',
+    }}
+  >
+    <Fragment slot="content">
+      <p class="text-sm font-semibold uppercase tracking-widest text-secondary mb-2">Approach</p>
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Trade Defence Requires Strategic Commercial Positioning.</h3>
+      <p class="text-muted mb-4">Trade defence matters are rarely limited to legal or procedural questions. Tariff exposure, product strategy, market access, geopolitical pressure, and commercial relationships often intersect. Our approach connects these dimensions into coordinated trade defence advisory.</p>
+    </Fragment>
+  </Content>
+
+  <!-- Testimonials Widget *********** -->
+
+  <Testimonials
+    title="Representative Advisory Areas"
+    testimonials={[
+      {
+        testimonial: 'Anti-dumping, countervailing duty, safeguard, and trade remedy advisory.',
+        name: 'Trade Remedies',
+        job: '',
+        image: {
+          src: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+          alt: 'Trade Remedies',
+        },
+      },
+      {
+        testimonial: 'Strategic assessment of tariff impact and cross-border commercial implications.',
+        name: 'Tariff Exposure',
+        job: '',
+        image: {
+          src: 'https://images.unsplash.com/flagged/photo-1570612861542-284f4c12e75f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+          alt: 'Tariff Exposure',
+        },
+      },
+      {
+        testimonial: 'Support for organizations responding to restrictions affecting international market access.',
+        name: 'Market Access Defence',
+        job: '',
+        image: {
+          src: 'https://images.unsplash.com/photo-1512361436605-a484bdb34b5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+          alt: 'Market Access Defence',
+        },
+      },
+    ]}
+  />
+
+  <!-- FAQs Widget ******************* -->
+
+  <FAQs
+    title="Common Advisory Questions"
+    items={[
+      {
+        title: 'What types of trade defence matters do you advise on?',
+        description:
+          'We advise on anti-dumping matters, countervailing duties, safeguards, tariff exposure, and trade restrictions.',
+      },
+      {
+        title: 'Do you support companies affected by new tariffs or restrictions?',
+        description:
+          'Yes. We help organizations assess exposure, commercial impact, and available response strategies.',
+      },
+      {
+        title: 'Do you work across jurisdictions?',
+        description:
+          'Yes. We advise on trade defence matters involving multiple markets, jurisdictions, and trade corridors.',
+      },
+      {
+        title: 'How is your approach different?',
+        description:
+          'We connect trade remedy analysis with commercial strategy, market access, and cross-border decision-making.',
+      },
+      {
+        title: 'How do engagements begin?',
+        description:
+          'Most engagements begin with a review of the trade measure, affected products, relevant jurisdictions, and business impact.',
+      },
+    ]}
+  />
+
+  <!-- CallToAction Widget *********** -->
+
+  <CallToAction
+    title="Discuss Your Trade Defence Requirements."
+    subtitle="Speak with us about tariffs, trade remedies, anti-dumping matters, safeguards, or market access restrictions."
+    actions={[
+      { variant: 'primary', text: 'Request Consultation', href: '/contact' },
     ]}
   />
 </Layout>

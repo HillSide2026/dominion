@@ -1,41 +1,226 @@
 ---
-import Layout from '~/layouts/LandingLayout.astro';
+import Layout from '~/layouts/PageLayout.astro';
 
-import Hero from '~/components/widgets/Hero.astro';
+import Hero2 from '~/components/widgets/Hero2.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
+import Features3 from '~/components/widgets/Features3.astro';
+import Content from '~/components/widgets/Content.astro';
+import Testimonials from '~/components/widgets/Testimonials.astro';
+import FAQs from '~/components/widgets/FAQs.astro';
 
 const metadata = {
-  title: 'Product Details Landing Page Demo',
+  title: 'Treasury Advisory',
 };
 ---
 
 <Layout metadata={metadata}>
   <!-- Hero2 Widget ******************* -->
 
-  <Hero
-    tagline="Product Details Demo"
-    title="Product Landing Page: Showcase with Precision and Passion!"
-    subtitle="Step-by-step guide to designing a Landing Page that highlights every facet of your product or service."
+  <Hero2
+    tagline="Treasury Advisory"
     actions={[
-      { variant: 'primary', text: 'Call to Action', href: '#', icon: 'tabler:square-rounded-arrow-right' },
-      { text: 'Learn more', href: '#' },
+      { variant: 'primary', text: 'Request Consultation', href: '/contact' },
+      { text: 'View Treasury Areas', href: '#features' },
     ]}
     image={{
-      src: 'https://images.unsplash.com/photo-1473188588951-666fce8e7c68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2174&q=80',
-      alt: 'A spotlight on a product. Product Details Landing Page Demo',
+      src: 'https://images.unsplash.com/photo-1535303311164-664fc9ec6532?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80',
+      alt: 'Treasury Advisory',
+    }}
+  >
+    <Fragment slot="title">
+      Strategic Treasury Advisory for International Operations.
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      We advise organizations managing cross-border treasury structures, liquidity coordination, supplier payments, currency exposure, and international financial operations.
+    </Fragment>
+  </Hero2>
+
+  <!-- Features3 Widget ************** -->
+
+  <Features3
+    id="features"
+    title="How Engagements Typically Begin."
+    subtitle="Engagements typically begin with a review of treasury structure, cross-border payment flows, liquidity needs, currency exposure, and operational requirements."
+    tagline="Engagement Process"
+    columns={2}
+    items={[
+      {
+        title: 'Initial Consultation',
+        description: 'Discuss treasury priorities, international operations, payment flows, and current constraints.',
+        icon: 'tabler:square-number-1',
+      },
+      {
+        title: 'Treasury Assessment',
+        description: 'Review liquidity coordination, supplier payments, currency exposure, and cross-border financial operations.',
+        icon: 'tabler:square-number-2',
+      },
+      {
+        title: 'Strategic Analysis',
+        description: 'Identify structural inefficiencies, risk exposure, and opportunities for improved treasury coordination.',
+        icon: 'tabler:square-number-3',
+      },
+      {
+        title: 'Ongoing Advisory Support',
+        description: 'Provide continuing advisory support across treasury structure, liquidity coordination, and international financial operations.',
+        icon: 'tabler:square-number-4',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1521517407911-565264e7d82d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80',
+      alt: 'Advisory Engagement',
     }}
   />
 
-  <CallToAction
-    title="Coming soon"
-    subtitle="We are working on the content of these demo pages. You will see them very soon. Stay tuned Stay tuned!"
-    actions={[
+  <!-- Content Widget **************** -->
+
+  <Content
+    isReversed
+    items={[
       {
-        variant: 'primary',
-        text: 'Download Template',
-        href: 'https://github.com/arthelokyo/astrowind',
-        icon: 'tabler:download',
+        title: 'Treasury Structure',
+        description: 'Advisory relating to treasury models, cross-border coordination, and international operating requirements.',
+        icon: 'tabler:wand',
       },
+      {
+        title: 'Liquidity Coordination',
+        description: 'Support for organizations managing liquidity across markets, entities, and currencies.',
+        icon: 'tabler:settings',
+      },
+      {
+        title: 'Supplier Payments',
+        description: 'Advisory relating to supplier payment flows, procurement finance, and cross-border payment structures.',
+        icon: 'tabler:template',
+      },
+      {
+        title: 'Currency Exposure',
+        description: 'Guidance on currency risk, settlement considerations, and international operating exposure.',
+        icon: 'tabler:carousel-horizontal',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1576153192621-7a3be10b356e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1674&q=80',
+      alt: 'Treasury Capabilities',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Integrated Advisory Capabilities</h3>
+    </Fragment>
+  </Content>
+
+  <!-- Content Widget **************** -->
+
+  <Content
+    isAfterContent
+    items={[
+      {
+        title: 'Treasury Structure',
+        description: 'Advisory relating to cross-border treasury design and operating models.',
+        icon: 'tabler:globe',
+      },
+      {
+        title: 'Liquidity Management',
+        description: 'Support for coordinating liquidity across markets, entities, and currencies.',
+        icon: 'tabler:building-bank',
+      },
+      {
+        title: 'Payment Flows',
+        description: 'Advisory relating to supplier payments, settlement routes, and operational payment requirements.',
+        icon: 'tabler:shield-check',
+      },
+      {
+        title: 'Currency Exposure',
+        description: 'Strategic review of currency risk and international financial exposure.',
+        icon: 'tabler:route',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1453738773917-9c3eff1db985?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+      alt: 'Treasury Approach',
+    }}
+  >
+    <Fragment slot="content">
+      <p class="text-sm font-semibold uppercase tracking-widest text-secondary mb-2">Approach</p>
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">International Treasury Requires Coordinated Financial Strategy.</h3>
+      <p class="text-muted mb-4">Treasury decisions influence procurement, supplier relationships, liquidity, currency exposure, and international operations. Our approach connects these considerations into practical advisory for organizations operating across borders.</p>
+    </Fragment>
+  </Content>
+
+  <!-- Testimonials Widget *********** -->
+
+  <Testimonials
+    title="Representative Advisory Areas"
+    testimonials={[
+      {
+        testimonial: 'Cross-border treasury models, operating structures, and financial coordination.',
+        name: 'Treasury Structure',
+        job: '',
+        image: {
+          src: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+          alt: 'Treasury Structure',
+        },
+      },
+      {
+        testimonial: 'Support for managing liquidity across jurisdictions, entities, and currencies.',
+        name: 'Liquidity Coordination',
+        job: '',
+        image: {
+          src: 'https://images.unsplash.com/flagged/photo-1570612861542-284f4c12e75f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+          alt: 'Liquidity Coordination',
+        },
+      },
+      {
+        testimonial: 'Advisory relating to international supplier payments and procurement-linked finance.',
+        name: 'Supplier Payment Strategy',
+        job: '',
+        image: {
+          src: 'https://images.unsplash.com/photo-1512361436605-a484bdb34b5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+          alt: 'Supplier Payment Strategy',
+        },
+      },
+    ]}
+  />
+
+  <!-- FAQs Widget ******************* -->
+
+  <FAQs
+    title="Common Advisory Questions"
+    items={[
+      {
+        title: 'What types of organizations do you advise?',
+        description:
+          'We advise organizations with international operations, supplier networks, cross-border payment flows, or multi-currency exposure.',
+      },
+      {
+        title: 'What kinds of treasury matters do you work on?',
+        description:
+          'Our work includes treasury structure, liquidity coordination, supplier payments, currency exposure, and international financial operations.',
+      },
+      {
+        title: 'Do you work across jurisdictions?',
+        description:
+          'Yes. We advise organizations managing treasury considerations across multiple markets and operating entities.',
+      },
+      {
+        title: 'How is your approach different?',
+        description:
+          'We connect treasury decisions with operational requirements, supplier relationships, currency exposure, and international commercial strategy.',
+      },
+      {
+        title: 'How do engagements begin?',
+        description:
+          'Most engagements begin with a review of treasury structure, payment flows, liquidity requirements, and international operating needs.',
+      },
+    ]}
+  />
+
+  <!-- CallToAction Widget *********** -->
+
+  <CallToAction
+    title="Discuss Your Treasury Advisory Requirements."
+    subtitle="Speak with us about treasury structure, liquidity coordination, supplier payments, or international financial operations."
+    actions={[
+      { variant: 'primary', text: 'Request Consultation', href: '/contact' },
     ]}
   />
 </Layout>

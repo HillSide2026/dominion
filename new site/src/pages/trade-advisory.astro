@@ -1,41 +1,216 @@
 ---
-import Layout from '~/layouts/LandingLayout.astro';
+import Layout from '~/layouts/PageLayout.astro';
 
-import Hero from '~/components/widgets/Hero.astro';
+import Hero2 from '~/components/widgets/Hero2.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
+import Features3 from '~/components/widgets/Features3.astro';
+import Content from '~/components/widgets/Content.astro';
+import Testimonials from '~/components/widgets/Testimonials.astro';
+import FAQs from '~/components/widgets/FAQs.astro';
 
 const metadata = {
-  title: 'Product Details Landing Page Demo',
+  title: 'Trade Advisory',
 };
 ---
 
 <Layout metadata={metadata}>
   <!-- Hero2 Widget ******************* -->
 
-  <Hero
-    tagline="Product Details Demo"
-    title="Product Landing Page: Showcase with Precision and Passion!"
-    subtitle="Step-by-step guide to designing a Landing Page that highlights every facet of your product or service."
+  <Hero2
+    tagline="Trade Advisory"
     actions={[
-      { variant: 'primary', text: 'Call to Action', href: '#', icon: 'tabler:square-rounded-arrow-right' },
-      { text: 'Learn more', href: '#' },
+      { variant: 'primary', text: 'Request Consultation', href: '/contact' },
+      { text: 'View Advisory Areas', href: '#features' },
     ]}
     image={{
-      src: 'https://images.unsplash.com/photo-1473188588951-666fce8e7c68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2174&q=80',
-      alt: 'A spotlight on a product. Product Details Landing Page Demo',
+      src: 'https://images.unsplash.com/photo-1535303311164-664fc9ec6532?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80',
+      alt: 'Trade Advisory',
+    }}
+  >
+    <Fragment slot="title">
+      Strategic Trade Advisory for Global Leaders.
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      We advise global businesses navigating international trade, market entry, trade defence matters, and cross-border strategy.
+    </Fragment>
+  </Hero2>
+
+  <!-- Features3 Widget ************** -->
+
+  <Features3
+    id="features"
+    title="How Engagements Typically Begin."
+    subtitle="Our engagements typically begin with a review of trade exposure, market priorities, jurisdictional considerations, and cross-border commercial objectives."
+    tagline="Engagement Process"
+    columns={2}
+    items={[
+      {
+        title: 'Initial Consultation',
+        description: 'Discuss trade priorities, international operations, and current commercial considerations.',
+        icon: 'tabler:square-number-1',
+      },
+      {
+        title: 'Trade Assessment',
+        description: 'Review market entry objectives, trade exposure, and jurisdiction-specific considerations.',
+        icon: 'tabler:square-number-2',
+      },
+      {
+        title: 'Strategic Analysis',
+        description: 'Assess trade risks, commercial implications, and broader cross-border considerations.',
+        icon: 'tabler:square-number-3',
+      },
+      {
+        title: 'Ongoing Advisory Support',
+        description: 'Provide ongoing advisory support across trade strategy, market access, and trade defence matters.',
+        icon: 'tabler:square-number-4',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1521517407911-565264e7d82d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80',
+      alt: 'Advisory Engagement',
     }}
   />
 
-  <CallToAction
-    title="Coming soon"
-    subtitle="We are working on the content of these demo pages. You will see them very soon. Stay tuned Stay tuned!"
-    actions={[
+  <!-- Content Widget **************** -->
+
+  <Content
+    isReversed
+    items={[
       {
-        variant: 'primary',
-        text: 'Download Template',
-        href: 'https://github.com/arthelokyo/astrowind',
-        icon: 'tabler:download',
+        title: 'Trade Strategy',
+        description: 'Strategic advisory relating to international trade positioning, market access, and cross-border commercial considerations.',
+        icon: 'tabler:wand',
       },
+      {
+        title: 'Market Entry',
+        description: 'Advisory support for organizations entering new jurisdictions and evaluating international expansion opportunities.',
+        icon: 'tabler:settings',
+      },
+      {
+        title: 'Trade Defence',
+        description: 'Strategic guidance relating to trade remedies, tariff exposure, anti-dumping matters, and evolving trade policy environments.',
+        icon: 'tabler:template',
+      },
+      {
+        title: 'Customs & Trade Considerations',
+        description: 'Advisory relating to customs exposure, tariffs, transfer pricing and supply chain optimization.',
+        icon: 'tabler:carousel-horizontal',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1576153192621-7a3be10b356e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1674&q=80',
+      alt: 'Advisory Capabilities',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Integrated Advisory Capabilities</h3>
+    </Fragment>
+  </Content>
+
+  <!-- Content Widget **************** -->
+
+  <Content
+    isAfterContent
+    items={[
+      {
+        title: 'Trade Strategy',
+        description: 'Strategic advisory relating to market access, trade positioning, and international commercial considerations.',
+        icon: 'tabler:globe',
+      },
+      {
+        title: 'Market Entry',
+        description: 'Guidance for organizations expanding into new jurisdictions or evaluating international growth opportunities.',
+        icon: 'tabler:building-bank',
+      },
+      {
+        title: 'Trade Defence',
+        description: 'Advisory relating to trade remedies, tariff exposure, anti-dumping matters, and broader trade policy developments.',
+        icon: 'tabler:shield-check',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1453738773917-9c3eff1db985?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+      alt: 'Trade Operations',
+    }}
+  >
+    <Fragment slot="content">
+      <p class="text-sm font-semibold uppercase tracking-widest text-secondary mb-2">Approach</p>
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">International Trade Requires Coordinated Strategic Advisory.</h3>
+      <p class="text-muted mb-4">International trade decisions rarely exist in isolation. Market access, commercial strategy, trade policy, and geopolitical developments continuously shape cross-border operations. Our approach brings these considerations together through integrated trade advisory grounded in commercial realities.</p>
+    </Fragment>
+  </Content>
+
+  <!-- Testimonials Widget *********** -->
+
+  <Testimonials
+    title="Representative Advisory Areas"
+    testimonials={[
+      {
+        testimonial: 'Cross-border market access, trade positioning, and international commercial advisory.',
+        name: 'Trade Advisory',
+        job: '',
+        image: {
+          src: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+          alt: 'Trade Advisory',
+        },
+      },
+      {
+        testimonial: 'Strategic advisory relating to trade remedies, tariff exposure, and international trade restrictions.',
+        name: 'Trade Defence',
+        job: '',
+        image: {
+          src: 'https://images.unsplash.com/flagged/photo-1570612861542-284f4c12e75f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+          alt: 'Trade Defence',
+        },
+      },
+      {
+        testimonial: 'Support for organizations entering new jurisdictions and navigating cross-border commercial considerations.',
+        name: 'Market Entry',
+        job: '',
+        image: {
+          src: 'https://images.unsplash.com/photo-1512361436605-a484bdb34b5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+          alt: 'Market Entry',
+        },
+      },
+    ]}
+  />
+
+  <!-- FAQs Widget ******************* -->
+
+  <FAQs
+    title="Common Advisory Questions"
+    items={[
+      {
+        title: 'What types of organizations do you advise?',
+        description:
+          'We advise organizations operating across international trade, manufacturing, logistics, distribution, and cross-border commercial environments.',
+      },
+      {
+        title: 'What kinds of matters do you typically work on?',
+        description:
+          'Our work includes trade advisory, market entry strategy, customs considerations, trade defence matters, and cross-border commercial advisory.',
+      },
+      {
+        title: 'Do you work across jurisdictions?',
+        description:
+          'Yes. We advise organizations operating across multiple jurisdictions and international trade environments.',
+      },
+      {
+        title: 'How is Dominion Partners different from traditional advisory firms?',
+        description:
+          'Our approach combines trade strategy, commercial awareness, and cross-border operational understanding within a coordinated advisory framework.',
+      },
+    ]}
+  />
+
+  <!-- CallToAction Widget *********** -->
+
+  <CallToAction
+    title="Discuss Your Trade Advisory Requirements."
+    subtitle="Speak with us about trade strategy, market entry, trade defence matters, or broader cross-border commercial considerations."
+    actions={[
+      { variant: 'primary', text: 'Request Consultation', href: '/contact' },
     ]}
   />
 </Layout>

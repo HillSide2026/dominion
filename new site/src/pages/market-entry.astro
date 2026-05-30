@@ -1,0 +1,226 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+
+import Hero2 from '~/components/widgets/Hero2.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+import Features3 from '~/components/widgets/Features3.astro';
+import Content from '~/components/widgets/Content.astro';
+import Testimonials from '~/components/widgets/Testimonials.astro';
+import FAQs from '~/components/widgets/FAQs.astro';
+
+const metadata = {
+  title: 'Market Entry',
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- Hero2 Widget ******************* -->
+
+  <Hero2
+    tagline="Market Entry"
+    actions={[
+      { variant: 'primary', text: 'Request Consultation', href: '/contact' },
+      { text: 'View Market Entry Areas', href: '#features' },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1535303311164-664fc9ec6532?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80',
+      alt: 'Market Entry',
+    }}
+  >
+    <Fragment slot="title">
+      Strategic Market Entry Advisory for International Expansion.
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      We advise organizations entering new jurisdictions, evaluating market access, trade exposure, local requirements, and cross-border commercial strategy.
+    </Fragment>
+  </Hero2>
+
+  <!-- Features3 Widget ************** -->
+
+  <Features3
+    id="features"
+    title="How Engagements Typically Begin."
+    subtitle="Engagements typically begin with a review of expansion objectives, target jurisdictions, trade exposure, commercial structure, and market access considerations."
+    tagline="Engagement Process"
+    columns={2}
+    items={[
+      {
+        title: 'Initial Consultation',
+        description: 'Discuss expansion priorities, target markets, operating model, and commercial objectives.',
+        icon: 'tabler:square-number-1',
+      },
+      {
+        title: 'Market Entry Assessment',
+        description: 'Review jurisdictional requirements, trade exposure, local constraints, and market access considerations.',
+        icon: 'tabler:square-number-2',
+      },
+      {
+        title: 'Strategic Analysis',
+        description: 'Identify entry risks, commercial implications, and practical options for market positioning.',
+        icon: 'tabler:square-number-3',
+      },
+      {
+        title: 'Ongoing Advisory Support',
+        description: 'Provide continuing advisory support across market entry, trade exposure, and cross-border expansion.',
+        icon: 'tabler:square-number-4',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1521517407911-565264e7d82d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80',
+      alt: 'Advisory Engagement',
+    }}
+  />
+
+  <!-- Content Widget **************** -->
+
+  <Content
+    isReversed
+    items={[
+      {
+        title: 'Market Access',
+        description: 'Advisory relating to market access, entry barriers, trade restrictions, and jurisdictional requirements.',
+        icon: 'tabler:wand',
+      },
+      {
+        title: 'Jurisdictional Review',
+        description: 'Support for evaluating local requirements, operating constraints, and commercial feasibility.',
+        icon: 'tabler:settings',
+      },
+      {
+        title: 'Entry Strategy',
+        description: 'Strategic guidance on international expansion, positioning, and cross-border operating models.',
+        icon: 'tabler:template',
+      },
+      {
+        title: 'Trade Exposure',
+        description: 'Advisory relating to customs exposure, tariff considerations, and import/export requirements.',
+        icon: 'tabler:carousel-horizontal',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1576153192621-7a3be10b356e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1674&q=80',
+      alt: 'Market Entry Capabilities',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Integrated Advisory Capabilities</h3>
+    </Fragment>
+  </Content>
+
+  <!-- Content Widget **************** -->
+
+  <Content
+    isAfterContent
+    items={[
+      {
+        title: 'Market Access',
+        description: 'Advisory relating to entry barriers, trade restrictions, and jurisdictional requirements.',
+        icon: 'tabler:globe',
+      },
+      {
+        title: 'Commercial Positioning',
+        description: 'Support for evaluating market opportunity, competitive constraints, and operating assumptions.',
+        icon: 'tabler:building-bank',
+      },
+      {
+        title: 'Trade Exposure',
+        description: 'Review of customs considerations, tariffs, import/export requirements, and trade obligations.',
+        icon: 'tabler:shield-check',
+      },
+      {
+        title: 'Cross-Border Operating Model',
+        description: 'Guidance on commercial structure, local coordination, and international operating requirements.',
+        icon: 'tabler:route',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1453738773917-9c3eff1db985?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+      alt: 'Market Entry Approach',
+    }}
+  >
+    <Fragment slot="content">
+      <p class="text-sm font-semibold uppercase tracking-widest text-secondary mb-2">Approach</p>
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Market Entry Requires More Than Expansion Planning.</h3>
+      <p class="text-muted mb-4">Entering a new market involves trade policy, local requirements, commercial positioning, operational readiness, and geopolitical context. Our approach brings these considerations together into practical market entry strategy.</p>
+    </Fragment>
+  </Content>
+
+  <!-- Testimonials Widget *********** -->
+
+  <Testimonials
+    title="Representative Advisory Areas"
+    testimonials={[
+      {
+        testimonial: 'Assessment of market barriers, local requirements, and trade-related entry considerations.',
+        name: 'Market Access',
+        job: '',
+        image: {
+          src: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+          alt: 'Market Access',
+        },
+      },
+      {
+        testimonial: 'Strategic support for jurisdiction selection, positioning, and expansion planning.',
+        name: 'Entry Strategy',
+        job: '',
+        image: {
+          src: 'https://images.unsplash.com/flagged/photo-1570612861542-284f4c12e75f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+          alt: 'Entry Strategy',
+        },
+      },
+      {
+        testimonial: 'Advisory relating to customs, tariffs, and import/export considerations.',
+        name: 'Trade Exposure',
+        job: '',
+        image: {
+          src: 'https://images.unsplash.com/photo-1512361436605-a484bdb34b5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+          alt: 'Trade Exposure',
+        },
+      },
+    ]}
+  />
+
+  <!-- FAQs Widget ******************* -->
+
+  <FAQs
+    title="Common Advisory Questions"
+    items={[
+      {
+        title: 'What types of organizations do you advise?',
+        description:
+          'We advise organizations entering new jurisdictions, expanding internationally, or evaluating cross-border commercial opportunities.',
+      },
+      {
+        title: 'What kinds of market entry matters do you work on?',
+        description:
+          'Our work includes market access, jurisdictional review, trade exposure, entry strategy, and cross-border operating considerations.',
+      },
+      {
+        title: 'Do you work across jurisdictions?',
+        description:
+          'Yes. We advise organizations evaluating expansion across multiple jurisdictions and international trade environments.',
+      },
+      {
+        title: 'How is your approach different?',
+        description:
+          'We connect market entry strategy with trade exposure, commercial positioning, local requirements, and cross-border operating realities.',
+      },
+      {
+        title: 'How do engagements begin?',
+        description:
+          'Most engagements begin with a review of expansion objectives, target jurisdictions, market access issues, and commercial requirements.',
+      },
+    ]}
+  />
+
+  <!-- CallToAction Widget *********** -->
+
+  <CallToAction
+    title="Discuss Your Market Entry Requirements."
+    subtitle="Speak with us about market access, jurisdictional review, trade exposure, or international expansion strategy."
+    actions={[
+      { variant: 'primary', text: 'Request Consultation', href: '/contact' },
+    ]}
+  />
+</Layout>

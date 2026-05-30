@@ -1,41 +1,226 @@
 ---
-import Layout from '~/layouts/LandingLayout.astro';
+import Layout from '~/layouts/PageLayout.astro';
 
-import Hero from '~/components/widgets/Hero.astro';
+import Hero2 from '~/components/widgets/Hero2.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
+import Features3 from '~/components/widgets/Features3.astro';
+import Content from '~/components/widgets/Content.astro';
+import Testimonials from '~/components/widgets/Testimonials.astro';
+import FAQs from '~/components/widgets/FAQs.astro';
 
 const metadata = {
-  title: 'Product Details Landing Page Demo',
+  title: 'Financial Regulation',
 };
 ---
 
 <Layout metadata={metadata}>
   <!-- Hero2 Widget ******************* -->
 
-  <Hero
-    tagline="Product Details Demo"
-    title="Product Landing Page: Showcase with Precision and Passion!"
-    subtitle="Step-by-step guide to designing a Landing Page that highlights every facet of your product or service."
+  <Hero2
+    tagline="Financial Regulation"
     actions={[
-      { variant: 'primary', text: 'Call to Action', href: '#', icon: 'tabler:square-rounded-arrow-right' },
-      { text: 'Learn more', href: '#' },
+      { variant: 'primary', text: 'Request Consultation', href: '/contact' },
+      { text: 'View Regulatory Areas', href: '#features' },
     ]}
     image={{
-      src: 'https://images.unsplash.com/photo-1473188588951-666fce8e7c68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2174&q=80',
-      alt: 'A spotlight on a product. Product Details Landing Page Demo',
+      src: 'https://images.unsplash.com/photo-1535303311164-664fc9ec6532?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80',
+      alt: 'Financial Regulation',
+    }}
+  >
+    <Fragment slot="title">
+      Strategic Advisory for Regulated Financial Activity.
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      We advise organizations navigating financial regulation, payment models, regulated activity, compliance exposure, and cross-border financial services obligations.
+    </Fragment>
+  </Hero2>
+
+  <!-- Features3 Widget ************** -->
+
+  <Features3
+    id="features"
+    title="How Engagements Typically Begin."
+    subtitle="Engagements typically begin with a review of the business model, regulated activities, transaction flows, jurisdictional exposure, and compliance obligations."
+    tagline="Engagement Process"
+    columns={2}
+    items={[
+      {
+        title: 'Initial Consultation',
+        description: 'Discuss the business model, financial activities, jurisdictions, and current regulatory concerns.',
+        icon: 'tabler:square-number-1',
+      },
+      {
+        title: 'Regulatory Assessment',
+        description: 'Review regulated activity, transaction flows, licensing considerations, and compliance exposure.',
+        icon: 'tabler:square-number-2',
+      },
+      {
+        title: 'Strategic Analysis',
+        description: 'Identify regulatory risks, structural considerations, and practical options for alignment.',
+        icon: 'tabler:square-number-3',
+      },
+      {
+        title: 'Ongoing Advisory Support',
+        description: 'Provide continuing advisory support across financial regulation, compliance strategy, and regulated operations.',
+        icon: 'tabler:square-number-4',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1521517407911-565264e7d82d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80',
+      alt: 'Advisory Engagement',
     }}
   />
 
-  <CallToAction
-    title="Coming soon"
-    subtitle="We are working on the content of these demo pages. You will see them very soon. Stay tuned Stay tuned!"
-    actions={[
+  <!-- Content Widget **************** -->
+
+  <Content
+    isReversed
+    items={[
       {
-        variant: 'primary',
-        text: 'Download Template',
-        href: 'https://github.com/arthelokyo/astrowind',
-        icon: 'tabler:download',
+        title: 'Regulated Activity',
+        description: 'Advisory relating to business models, financial activities, and regulatory classification.',
+        icon: 'tabler:wand',
       },
+      {
+        title: 'Payment Models',
+        description: 'Support for organizations evaluating payment flows, platform roles, and regulatory exposure.',
+        icon: 'tabler:settings',
+      },
+      {
+        title: 'Compliance Strategy',
+        description: 'Advisory relating to compliance obligations, governance, and operating controls.',
+        icon: 'tabler:template',
+      },
+      {
+        title: 'Cross-Border Regulation',
+        description: 'Guidance on financial services obligations across jurisdictions and operating models.',
+        icon: 'tabler:carousel-horizontal',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1576153192621-7a3be10b356e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1674&q=80',
+      alt: 'Regulatory Capabilities',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Integrated Advisory Capabilities</h3>
+    </Fragment>
+  </Content>
+
+  <!-- Content Widget **************** -->
+
+  <Content
+    isAfterContent
+    items={[
+      {
+        title: 'Regulatory Classification',
+        description: 'Advisory relating to whether and how business activities may be regulated.',
+        icon: 'tabler:globe',
+      },
+      {
+        title: 'Transaction Flows',
+        description: 'Review of payment flows, platform roles, and responsibility across participants.',
+        icon: 'tabler:building-bank',
+      },
+      {
+        title: 'Compliance Architecture',
+        description: 'Support for practical compliance structures aligned with operating realities.',
+        icon: 'tabler:shield-check',
+      },
+      {
+        title: 'Cross-Border Exposure',
+        description: 'Advisory relating to financial services activity across multiple jurisdictions.',
+        icon: 'tabler:route',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1453738773917-9c3eff1db985?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+      alt: 'Regulatory Approach',
+    }}
+  >
+    <Fragment slot="content">
+      <p class="text-sm font-semibold uppercase tracking-widest text-secondary mb-2">Approach</p>
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Financial Regulation Requires Strategic Operational Understanding.</h3>
+      <p class="text-muted mb-4">Financial regulation is shaped by business models, transaction flows, customer relationships, platform roles, and jurisdictional exposure. Our approach connects regulatory analysis with how the business actually operates.</p>
+    </Fragment>
+  </Content>
+
+  <!-- Testimonials Widget *********** -->
+
+  <Testimonials
+    title="Representative Advisory Areas"
+    testimonials={[
+      {
+        testimonial: 'Business model analysis, regulatory classification, and operating exposure.',
+        name: 'Regulated Activity',
+        job: '',
+        image: {
+          src: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+          alt: 'Regulated Activity',
+        },
+      },
+      {
+        testimonial: 'Advisory relating to transaction flows, platform roles, and responsibility allocation.',
+        name: 'Payment and Platform Models',
+        job: '',
+        image: {
+          src: 'https://images.unsplash.com/flagged/photo-1570612861542-284f4c12e75f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+          alt: 'Payment and Platform Models',
+        },
+      },
+      {
+        testimonial: 'Support for compliance structures, governance, and regulatory readiness.',
+        name: 'Compliance Strategy',
+        job: '',
+        image: {
+          src: 'https://images.unsplash.com/photo-1512361436605-a484bdb34b5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+          alt: 'Compliance Strategy',
+        },
+      },
+    ]}
+  />
+
+  <!-- FAQs Widget ******************* -->
+
+  <FAQs
+    title="Common Advisory Questions"
+    items={[
+      {
+        title: 'What types of organizations do you advise?',
+        description:
+          'We advise organizations operating in or adjacent to regulated financial services, payments, platforms, and cross-border financial activity.',
+      },
+      {
+        title: 'What kinds of financial regulation matters do you work on?',
+        description:
+          'Our work includes regulated activity analysis, payment model review, compliance strategy, and cross-border regulatory exposure.',
+      },
+      {
+        title: 'Do you work across jurisdictions?',
+        description:
+          'Yes. We advise organizations navigating financial regulatory considerations across multiple markets and operating structures.',
+      },
+      {
+        title: 'How is your approach different?',
+        description:
+          'We connect regulatory analysis with business models, transaction flows, operational structure, and commercial decision-making.',
+      },
+      {
+        title: 'How do engagements begin?',
+        description:
+          'Most engagements begin with a review of the business model, transaction flows, regulated activities, and jurisdictional exposure.',
+      },
+    ]}
+  />
+
+  <!-- CallToAction Widget *********** -->
+
+  <CallToAction
+    title="Discuss Your Financial Regulation Requirements."
+    subtitle="Speak with us about regulated activity, payment models, compliance exposure, or cross-border financial services obligations."
+    actions={[
+      { variant: 'primary', text: 'Request Consultation', href: '/contact' },
     ]}
   />
 </Layout>
