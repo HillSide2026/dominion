@@ -1,9 +1,6 @@
 export const headerLinks = [
   { text: 'Trade Advisory', href: '/trade-advisory' },
-  { text: 'Treasury', href: '/treasury' },
-  { text: 'Exports', href: '/exports' },
-  { text: 'Insights', href: '/insights' },
-  { text: 'Contact', href: '/contact' }
+  { text: 'Financial Services', href: '/finreg' }
 ];
 
 export const footerLinks = [
