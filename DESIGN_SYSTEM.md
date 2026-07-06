@@ -6,11 +6,31 @@ The site should feel **quietly powerful, precise, and credible** — consistent 
 
 ---
 
+## ⚠️ Palette Migration Pending
+
+The tokens documented in this file (and implemented in `app/globals.css`) are **not** the confirmed brand palette. They were an earlier, unconfirmed iteration built before the brand was finalized.
+
+The confirmed palette — used today by the `new site/` Astro build (`CustomStyles.astro`) — is:
+
+| Name | Hex | Role |
+|---|---|---|
+| Atlantic Blue | `#123A63` | Primary |
+| Midnight Trade Blue | `#071B34` | Secondary / dark surfaces, footer |
+| Andersen Heritage Red | `#A61E22` | Accent — institutional signature ink, used sparingly (small accents, underlines, badges — never buttons or large sections) |
+| Warm White | `#F7F6F3` | Page background |
+| Slate Text | `#5F6B7A` | Body text, muted labels |
+| Border Gray | `#D9DEE5` | Dividers, card borders |
+| Deep Ink | `#0A1220` | Headings, primary text on light backgrounds |
+
+`app/globals.css` and every table below still reflect the old, unconfirmed blue-only system (`#004ADB` primary, no red accent, cool slate grays instead of warm white). **Do not treat the tables below as current truth for new work** — they need to be rewritten token-by-token against the confirmed palette above as part of the Astro→Next.js port. Until that migration happens, this file describes the as-built state, not the target state.
+
+---
+
 ## Color Tokens
 
 All color values live in `app/globals.css` inside `@theme`. Pages and components use token classes — never hardcode hex values on components.
 
-### Brand Palette
+### Brand Palette (current implementation — pending migration, see above)
 
 | Token | Hex | Purpose |
 |---|---|---|

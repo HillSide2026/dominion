@@ -196,9 +196,9 @@ export default function FinregPage() {
           className="object-cover"
           priority={false}
         />
-        <div className="absolute inset-0 bg-slate-950/45" />
-        <div className="absolute inset-0 bg-gradient-to-r from-slate-950/88 via-slate-950/72 to-slate-950/30" />
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/45 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-brand-navy/45" />
+        <div className="absolute inset-0 bg-gradient-to-r from-brand-navy/88 via-brand-navy/72 to-brand-navy/30" />
+        <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/45 via-transparent to-transparent" />
         <div className="relative z-10 mx-auto flex min-h-[720px] max-w-7xl items-center px-6 lg:px-8">
           <div className="max-w-[620px]">
             <h2 className="text-5xl font-semibold leading-[1.05] tracking-tight text-white">

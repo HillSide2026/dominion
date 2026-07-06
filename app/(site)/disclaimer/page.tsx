@@ -5,13 +5,13 @@ export default function DisclaimerPage() {
         <p className="text-sm font-semibold uppercase tracking-wide text-brand-primary">
           Legal
         </p>
-        <h1 className="mt-4 text-3xl font-semibold text-gray-950">
+        <h1 className="mt-4 text-3xl font-semibold text-brand-ink">
           Disclaimers
         </h1>
 
-        <div className="mt-10 space-y-10 text-sm leading-7 text-gray-700">
+        <div className="mt-10 space-y-10 text-sm leading-7 text-brand-text">
           <section>
-            <h2 className="text-base font-semibold text-gray-950">
+            <h2 className="text-base font-semibold text-brand-ink">
               No legal, tax, or financial advice
             </h2>
             <p className="mt-3">
@@ -25,7 +25,7 @@ export default function DisclaimerPage() {
           </section>
 
           <section>
-            <h2 className="text-base font-semibold text-gray-950">
+            <h2 className="text-base font-semibold text-brand-ink">
               Advisory outputs are not recommendations
             </h2>
             <p className="mt-3">
@@ -38,7 +38,7 @@ export default function DisclaimerPage() {
           </section>
 
           <section>
-            <h2 className="text-base font-semibold text-gray-950">
+            <h2 className="text-base font-semibold text-brand-ink">
               No guarantee of outcomes
             </h2>
             <p className="mt-3">
@@ -51,7 +51,7 @@ export default function DisclaimerPage() {
           </section>
 
           <section>
-            <h2 className="text-base font-semibold text-gray-950">
+            <h2 className="text-base font-semibold text-brand-ink">
               Andersen Global affiliation
             </h2>
             <p className="mt-3">
@@ -66,7 +66,7 @@ export default function DisclaimerPage() {
           </section>
 
           <section>
-            <h2 className="text-base font-semibold text-gray-950">
+            <h2 className="text-base font-semibold text-brand-ink">
               Confidentiality
             </h2>
             <p className="mt-3">
@@ -78,7 +78,7 @@ export default function DisclaimerPage() {
           </section>
 
           <section>
-            <h2 className="text-base font-semibold text-gray-950">
+            <h2 className="text-base font-semibold text-brand-ink">
               Limitation of liability
             </h2>
             <p className="mt-3">

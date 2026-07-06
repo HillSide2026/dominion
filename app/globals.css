@@ -52,20 +52,19 @@
   --color-sidebar-border: hsl(var(--sidebar-border));
   --color-sidebar-ring: hsl(var(--sidebar-ring));
 
-  --color-brand-primary: #004ADB;
-  --color-brand-primary-hover: #003AAD;
-  --color-brand-secondary: #0072CE;
-  --color-brand-ink: #08111F;
-  --color-brand-text: #64748b;
-  --color-brand-muted: #f8fafc;
-  --color-brand-card: #f1f5f9;
-  --color-brand-border: #e2e8f0;
-  --color-brand-navy: #071225;
-  --color-brand-navy-light: #102A6B;
-  --color-brand-navy-mid: #0F2459;
-  --color-brand-navy-end: #133070;
-  --color-brand-accent: #EAF1FF;
+  --color-brand-primary: #123A63;
+  --color-brand-primary-hover: #071B34;
+  --color-brand-secondary: #071B34;
+  --color-brand-ink: #0A1220;
+  --color-brand-text: #5F6B7A;
+  --color-brand-muted: #F7F6F3;
+  --color-brand-card: #FFFFFF;
+  --color-brand-border: #D9DEE5;
+  --color-brand-navy: #071B34;
+  --color-brand-navy-end: #123A63;
+  --color-brand-accent: #E7ECF3;
   --color-brand-on-dark: #BFD4FF;
+  --color-brand-signature: #A61E22;
 
   --radius-lg: var(--radius);
   --radius-md: calc(var(--radius) - 2px);
@@ -288,12 +287,12 @@
 
 @layer components {
   .btn {
-    @apply inline-flex items-center justify-center rounded-full border border-gray-400 bg-transparent text-base font-medium leading-snug text-brand-ink transition duration-200 ease-in py-3.5 px-6 hover:bg-gray-100 hover:border-gray-600 md:px-8;
+    @apply inline-flex items-center justify-center rounded-full border border-brand-border bg-transparent text-base font-medium leading-snug text-brand-ink transition duration-200 ease-in py-3.5 px-6 hover:bg-brand-muted hover:border-brand-primary md:px-8;
   }
   .btn-primary {
     @apply inline-flex items-center justify-center rounded-full border border-brand-primary bg-brand-primary text-base font-semibold leading-snug text-white transition duration-200 ease-in py-3.5 px-6 hover:bg-brand-primary-hover hover:border-brand-primary-hover hover:text-white md:px-8;
   }
   .btn-secondary {
-    @apply inline-flex items-center justify-center rounded-full border border-gray-400 bg-transparent text-base font-medium leading-snug text-brand-ink transition duration-200 ease-in py-3.5 px-6 hover:bg-gray-100 hover:border-gray-600 md:px-8;
+    @apply inline-flex items-center justify-center rounded-full border border-brand-border bg-transparent text-base font-medium leading-snug text-brand-ink transition duration-200 ease-in py-3.5 px-6 hover:bg-brand-muted hover:border-brand-primary md:px-8;
   }
 }
